@@ -3,7 +3,7 @@
 # notarized by Apple, and stapled. Output in .release/.
 #
 # One-time setup (stores Apple ID + app-specific password in Keychain):
-#   xcrun notarytool store-credentials scanqr-notary \
+#   xcrun notarytool store-credentials freer \
 #       --apple-id changyong_liu_cn@hotmail.com \
 #       --team-id 5768V787GP \
 #       --password <APP_SPECIFIC_PASSWORD_FROM_APPLEID.APPLE.COM>
@@ -13,7 +13,7 @@ ROOT="$(cd "$(dirname "$0")" && pwd)"
 cd "$ROOT"
 
 SIGN_IDENTITY="Developer ID Application: CHANGYONG LIU (5768V787GP)"
-KEYCHAIN_PROFILE="scanqr-notary"
+KEYCHAIN_PROFILE="${KEYCHAIN_PROFILE:-freer}"
 APP_NAME="ScanQR"
 BUILD_DIR=".release"
 APP="$BUILD_DIR/$APP_NAME.app"
