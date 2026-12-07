@@ -13,7 +13,7 @@
 /* QR flow */
 "menu_qr_code" = "QR Code";
 "qr_code" = "QR Code";
-"scan_qr_code" = "Scan QR Code";
+"scan_qr_code" = "Click here to scan a QR code";
 "make_qr_code" = "Make QR Code";
 "error_creating_qr" = "No text to create QR code";
 "error_saving_qr" = "Error saving QR code";

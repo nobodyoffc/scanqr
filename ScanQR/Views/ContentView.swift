@@ -92,7 +92,8 @@ struct ContentView: View {
         .contentShape(RoundedRectangle(cornerRadius: 16))
         .onTapGesture {
             textFocused = false
-            Task { await vm.toggleScanning() }
+            // A tap starts scanning but never stops it; the Scan button toggles.
+            if !vm.isScanning { Task { await vm.toggleScanning() } }
         }
     }
 
