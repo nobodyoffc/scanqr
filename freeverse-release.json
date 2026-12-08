@@ -6,7 +6,7 @@
       "protocols": [] }
   ],
   "apps": [
-    { "stdName": "ScanQR", "asset": "ScanQR-*.dmg", "os": "macos", "types": ["tool"],
+    { "stdName": "ScanQR", "asset": "ScanQR-*.dmg", "local": ".release/ScanQR.dmg", "os": "macos", "types": ["tool"],
       "localNames": { "en": "ScanQR" },
       "desc": "ScanQR for macOS: scan and generate QR codes, with multi-page QRs compatible with Freer for Android.",
       "codes": ["ScanQR"], "protocols": [] }
